@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>MAXIMOV · 2 КиБ</title>
+<style>body{max-width:980px;margin:6vh auto;padding:20px;font:17px system-ui;color:#172e42}canvas{width:100%}p{color:#455c69}</style>
+<h1>Время обмена · 2 КиБ</h1><p>Выберите hist-m0.csv, hist-m1.csv или hist-m2.csv. Файл обрабатывается локально.</p>
+<input id="file" type="file" accept=".csv"><p id="info"></p><canvas id="graph" width="1000" height="420"></canvas>
+<script>
+const g=document.getElementById('graph').getContext('2d'),info=document.getElementById('info');
+document.getElementById('file').onchange=async e=>{
+const f=e.target.files[0];if(!f)return;
+g.clearRect(0,0,1000,420);
+const rows=(await f.text()).trim().split(/\r?\n/);
+if(rows.shift()!=='us_floor,count'||!rows.every(s=>/^\d+,\d+$/.test(s))){info.textContent='Выберите файл hist-mN.csv';return}
+const counts=Array(101).fill(0);
+for(const line of rows){const [t,n]=line.split(',').map(Number);counts[Math.min(100,Math.floor(t/5))]+=n}
+info.textContent=f.name+' · Завершено кругов '+counts.reduce((s,n)=>s+n,0)+' · От 500 мкс и выше '+counts[100]+'. Точное число превышений см. в поле late отчёта.';
+g.font='16px sans-serif';g.fillStyle='#172e42';g.fillText('Кругов на интервал 5 мкс · логарифмическая шкала',84,24);
+const max=Math.max(1,...counts),y=n=>358-300*Math.log1p(n)/Math.log1p(max);
+for(let t=1;t<=max;t*=10){g.fillText(String(t),4,y(t)+4);g.fillStyle='#d9e2e8';g.fillRect(84,y(t),900,1);g.fillStyle='#172e42'}
+counts.forEach((v,i)=>{g.fillStyle=i<40?'#087d82':i===40?'#ce8b14':'#c4452a';g.fillRect(84+i*8.8,y(v),8,358-y(v));if(i%10===0){g.fillStyle='#172e42';g.fillText(i===100?'≥500':String(i*5),74+i*8.8,380)}});
+g.fillText('Время круга, мкс',427,410)
+};
+</script></html>

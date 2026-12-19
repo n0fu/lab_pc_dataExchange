@@ -1,0 +1,36 @@
+1 old0 4
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=36 lost=0 min=14.785 median=25 avg=43.1978 p99=289 p99.9=467 max=732.012 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=36 lost=0 min=2.477 median=3 avg=24.2265 p99=269 p99.9=1056 max=1189.76 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=7 lost=0 min=3.443 median=9 avg=14.3867 p99=62 p99.9=1000 max=1008.91 warm_complete=10 warm_late=1 warm_lost=0
+1 old10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=12.338 median=25 avg=27.5618 p99=58 p99.9=61 max=80.05 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.501 median=2 avg=3.2415 p99=5 p99.9=11 max=15.557 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=9.538 median=12 avg=13.51 p99=25 p99.9=30 max=48.226 warm_complete=10 warm_late=0 warm_lost=0
+1 new10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=12.865 median=27 avg=31.8047 p99=64 p99.9=86 max=89.887 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.563 median=3 avg=3.54801 p99=7 p99.9=14 max=15.643 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=9.752 median=12 avg=14.8822 p99=27 p99.9=31 max=35.504 warm_complete=10 warm_late=0 warm_lost=0
+2 old0 4
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=12 lost=0 min=13.744 median=17 avg=23.7061 p99=205 p99.9=268 max=268.257 warm_complete=10 warm_late=2 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=13 lost=0 min=2.381 median=2 avg=13.038 p99=256 p99.9=1007 max=1020.23 warm_complete=10 warm_late=2 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=3.475 median=8 avg=8.23471 p99=17 p99.9=47 max=163.55 warm_complete=10 warm_late=1 warm_lost=0
+2 old10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=22.111 median=27 avg=30.5855 p99=58 p99.9=79 max=93.481 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.725 median=3 avg=3.4369 p99=5 p99.9=13 max=13.77 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=10.726 median=12 avg=14.2529 p99=27 p99.9=33 max=41.703 warm_complete=10 warm_late=0 warm_lost=0
+2 new10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=15.476 median=26 avg=32.0806 p99=66 p99.9=167 max=171.454 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.57 median=3 avg=3.55398 p99=5 p99.9=14 max=16.104 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=10.435 median=12 avg=15.2759 p99=32 p99.9=78 max=158.638 warm_complete=10 warm_late=0 warm_lost=0
+3 old0 4
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=16 lost=0 min=12.291 median=17 avg=24.7356 p99=264 p99.9=272 max=281.516 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=20 lost=0 min=2.323 median=2 avg=15.3398 p99=257 p99.9=1007 max=1008.5 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=1 lost=0 min=3.411 median=8 avg=9.00611 p99=17 p99.9=55 max=1002.36 warm_complete=10 warm_late=1 warm_lost=0
+3 old10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=22.221 median=27 avg=34.529 p99=125 p99.9=159 max=167.163 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.727 median=3 avg=3.75986 p99=9 p99.9=14 max=49.424 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=11.374 median=13 avg=16.1207 p99=47 p99.9=60 max=81.208 warm_complete=10 warm_late=0 warm_lost=0
+3 new10 0
+m0 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=12.296 median=25 avg=25.3091 p99=50 p99.9=54 max=55.329 warm_complete=10 warm_late=0 warm_lost=0
+m1 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=2.487 median=2 avg=3.02327 p99=5 p99.9=7 max=8.506 warm_complete=10 warm_late=0 warm_lost=0
+m2 bytes=2048 window_us=200 cycles=1000 complete=1000 late=0 lost=0 min=9.547 median=12 avg=12.5163 p99=23 p99.9=26 max=31.325 warm_complete=10 warm_late=0 warm_lost=0
